@@ -1,0 +1,8 @@
+= Collected data transformation patterns =
+
+== Drop non-numeric values ==
+
+```
+import numpy as np
+table.drop(table.index[~tidy['Value'].map(np.isreal)], inplace=True)
+```
