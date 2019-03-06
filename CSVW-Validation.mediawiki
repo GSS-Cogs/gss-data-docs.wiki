@@ -1,0 +1,10 @@
+= CSV on the web schema validation =
+
+Notes on:
+
+* using `csvlint`, `cloudfluff/csvlint` docker image of forked ODI csvlint Ruby package;
+
+* how we've pulled things apart such that we can express foreign key constraints on external codelists;
+
+* creating CSVW JSON metadata for schema style validation, using gss-utils `create-schema` commandline app.
+
