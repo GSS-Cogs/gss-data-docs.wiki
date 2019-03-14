@@ -1,5 +1,7 @@
 = GSS Data Project Documentation =
 
-Some [[Transformation Patterns]]
+[[Transformation Patterns]]
 
 [[CSVW Validation]]
+
+[[Continuous Data Delivery]]
