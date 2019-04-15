@@ -1,0 +1,1 @@
+This page describes the high level steps to review a statistical dataset in order to facilitate its conversion to RDF.
