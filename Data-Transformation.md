@@ -14,7 +14,7 @@ Open Jupyter Note book - To run the notebook, run the following command at the T
                           Command Prompt (Windows): 
 > jupyter notebook 
 
-Install Databaker : 
+### Install Databaker 
 [Databaker](https://github.com/sensiblecodeio/databaker)
 
 You can access databaker by creating a new Jupyter notebook and running the following in a Jupyter cell:
@@ -22,10 +22,12 @@ You can access databaker by creating a new Jupyter notebook and running the foll
 > from databaker.tutorial import tutorial
 > tutorial()
 
-GitHub
+### GitHub
+
 Create GitHub account, get log in details to [Git](https://github.com/ONS-OpenData)
 
-Sourcetree
+### Sourcetree
+
 Create source tree account to interact with Git
 
 [Sourcetree](https://www.sourcetreeapp.com/)
