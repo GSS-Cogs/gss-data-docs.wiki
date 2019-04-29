@@ -1,0 +1,1 @@
+A Python package developed to support gathering data and metadata for a datasets, ready for transformation and output.
