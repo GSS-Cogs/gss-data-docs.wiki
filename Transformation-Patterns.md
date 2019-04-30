@@ -51,6 +51,14 @@ t2['Country'] = 'World'
 tidy = pd.concat([t1, t2])
 ```
 
+## Categories
+
+Pandas allows us to convert columns to use the "categorical" type. Behind the scenes, this goes through a column and for
+each unique string, replaces it with a unique integer and creates a lookup table from the integers to the original strings.
+
+Since most of the time Pandas is working on in-memory tables, this can hugely reduce the memory requirements and can
+also speed up dealing with codelists, converting to notations and dealing with typo issues.
+
 ### Tidy data
 * Source data Format – xls, xlsx, flat, Odf, Text, odata
 * The columns headers are composed of the possible values
