@@ -181,7 +181,7 @@ The current process of sharing and storing dataset review comments is as follows
 ### Trello 
 
 * One Trello card per dataset is usually created on the [GSS Datasets board](https://trello.com/b/47X9oZjK/gss-datasets). 
-* During the review process, the card is moved to the "To Review" lane, and the comments on the output dimensions, codelists used etc. should be added directly to the card (e.g. https://trello.com/c/bIsgo4U8/121-dwelling-stock-estimates). 
+* During the review process, the card is moved to the "To Review" lane, and the comments on the output dimensions, codelists used etc. should be added directly to the card (e.g. https://trello.com/c/bIsgo4U8/121-dwelling-stock-estimates). These comments will be used as defining the target shape of tidy data in the subsequent data wrangling step.
 * The card can then be moved to the "To Tidy" lane, where the dataset will be transformed according to the review comments.
 
 
@@ -198,6 +198,8 @@ The current process of sharing and storing dataset review comments is as follows
 Once the dataset has been reviewed, transformed, converted to linked data and published in [GSS PMD](http://gss-data.org.uk/home), another round of checks should take place. At this point, the checks should focus on making sure that the published data is displayed correctly on the page and no errors are present.
 Some common things to check include:
 
+* Check that the dataset page does not return Error 500.
+This error can often be caused by having one Measure Type but multiple Units - e.g. a dataset having one Measure Type of `Count` but multiple Units of `Employees` and `Businesses` (see the full explanation here: https://trello.com/c/3pjBVbMD/3-uk-trade-in-goods-by-business-characteristics-experimental-statistics#comment-5c3f53176ecd7062ecb75dce). If that's the cause, a possible fix could be to create 2 separate Measure Types for e.g. `Count of employees` and `Count of businesses` instead.
 * The output of Jenkins tests (e.g. https://ci.floop.org.uk/job/GSS_data/job/Housing/job/WG-Social-housing-vacancies/3/testReport/(root)/) - this will show if any tests run on the data have failed, and if so, what the cause was.
 * Check that all Filters on the dataset page (e.g. http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhousing%2Fwg-social-housing-vacancies) are displayed as expected, i.e. no multiple labels per filter option etc. 
 * Select a few filters at random and make sure that the results produced match the selected criteria.
