@@ -37,7 +37,19 @@ table.drop_duplicates().to_csv...
 
 ## Multiple tables on one sheet
 
+## Implicit dimensions
 
+A table in a spreadsheet is typically a two-dimensional slice through the underlying hypercube and can often be thought
+of as a "summary" face of the hypercube, with the other dimensions hidden and usually totalled up via their top concept (total, all-ages, the-world, etc.)
+
+When we go through the tabs in a spreadsheet to create the eventual data cube, we need to work out which dimensions are implicitly fixed on each tab and what their top concept is...  e.g.
+
+```
+t1['Age'] = 'All'
+t2['Country'] = 'World'
+...
+tidy = pd.concat([t1, t2])
+```
 
 ### Tidy data
 * Source data Format – xls, xlsx, flat, Odf, Text, odata
