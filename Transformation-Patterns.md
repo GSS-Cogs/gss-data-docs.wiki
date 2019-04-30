@@ -1,11 +1,44 @@
-= Collected data transformation patterns =
-
-== Drop non-numeric values ==
+## Drop non-numeric values
 
 ```
 import numpy as np
 table.drop(table.index[~tidy['Value'].map(np.isreal)], inplace=True)
 ```
+
+## Ensure robust transform by starting from a cell that won't change much
+
+```
+topleft = tab.filter('World Total')
+```
+
+## Data markers
+
+## Confidence intervals
+
+## Missing attributes
+
+## Nil observations
+
+## Use notation rather than label
+
+```
+table['Some dimension'] = table['Some dimension'].map(pathify)
+```
+
+## Drop duplicates before output
+
+In order to catch issues where some combination of dimension values (a coordinate) might erroneously have multiple measured values, we can first drop any duplicate rows in the Tidied table, and then use CSVW validation to check for uniqueness of the values for the dimensions/measures (disregarding attributes).
+
+```
+table.drop_duplicates().to_csv...
+```
+
+## Lookup hierarchical dimensions
+
+## Multiple tables on one sheet
+
+
+
 ### Tidy data
 * Source data Format – xls, xlsx, flat, Odf, Text, odata
 * The columns headers are composed of the possible values
