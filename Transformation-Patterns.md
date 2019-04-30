@@ -59,6 +59,15 @@ each unique string, replaces it with a unique integer and creates a lookup table
 Since most of the time Pandas is working on in-memory tables, this can hugely reduce the memory requirements and can
 also speed up dealing with codelists, converting to notations and dealing with typo issues.
 
+## Dimension values split over multiple cells
+
+Sometimes dimension values can be quite long and are formatted either by merging a few cells, or by splitting the label
+over multiple cells.
+
+Where the labels are split over multiple cells, we need to re-write one of the cells and remove the other cells from the
+dimension lookup...
+
+
 ### Tidy data
 * Source data Format – xls, xlsx, flat, Odf, Text, odata
 * The columns headers are composed of the possible values
