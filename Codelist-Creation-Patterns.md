@@ -12,3 +12,5 @@ The file should have one row for each code in the list. The values of the cells 
 * `Sort Priority`: this column is optional and indicates the way the codes should be ordered in a codelist. Typically, top level code (e.g. `All`, `Total` etc.) is coded with 1, and the rest of the codes with 2, 3 and so on. 
 
 If a codelist needs to be created based on the values used in source data, it's best to create the codelist directly as part of the data wrangling step and save it as a separate CSV file.
+
+For codelists that are similar, there are several possible ways of managing that. One way is to create a single codelist and namespace the codes within it - e.g. the [age groups codelist](https://github.com/ONS-OpenData/ref_common/blob/master/codelists/age-groups.csv) combines a variety of age bands, all namespaced with separate prefixes - e.g. `agq/1-4`, `agr/15-24` etc to distinguish between the different classifications. Another option is to simply create separate codelists instead of using namespaces in `Notation`.
