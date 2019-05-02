@@ -31,3 +31,25 @@ Create source tree account to interact with Git
 ### Source tree Help 
 
 [Sourcetree Help](https://confluence.atlassian.com/get-started-with-sourcetree)
+### Install Jupytext
+
+[Jupytext install Git](https://github.com/mwouts/jupytext#installation)
+
+Follow below guidelines for windows installation, on Anaconda prompt run
+`conda install -c conda-forge jupytext`.
+
+Generate a Jupyter config file, on anaconda prompt
+`jupyter notebook --generate-config`.
+
+install the contents manager manually by appending below code to your .jupyter/jupyter_notebook_config.py file
+
+`c.NotebookApp.contents_manager_class = "jupytext.TextFileContentsManager"`, Then, restart Jupyter Notebook
+
+Run below extensions on Anaconda prompt to view Jupytext in Jupyter Notebook, Then, restart Jupyter Notebook
+
+`jupyter nbextension install --py jupytext`
+
+`jupyter nbextension enable --py jupytext` 
+
+***
+
