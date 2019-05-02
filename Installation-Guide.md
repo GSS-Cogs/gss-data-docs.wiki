@@ -31,6 +31,11 @@ Create source tree account to interact with Git
 ### Source tree Help 
 
 [Sourcetree Help](https://confluence.atlassian.com/get-started-with-sourcetree)
+
+### GSS Utils
+
+Install GSS Utils from [Git](https://github.com/ONS-OpenData/gss-utils)
+
 ### Install Jupytext
 
 [Jupytext install Git](https://github.com/mwouts/jupytext#installation)
