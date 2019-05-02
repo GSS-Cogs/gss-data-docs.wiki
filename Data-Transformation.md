@@ -10,4 +10,6 @@ Follow installation guidelines, Install Anaconda and other packages
 2. Create Git hub repository for data set,  repository name should be started with department name followed by data set name, link Github url to trello card in [ONS Opendata](https://github.com/ONS-OpenData). Clone repository in your local machine 
 3. Start your tidy data code in new Jupyter book from cloned folder, save all related documents in data folder for future commit
 
+Please follow below examples of various dataset as guidelines for tidy data generation 
+
 
