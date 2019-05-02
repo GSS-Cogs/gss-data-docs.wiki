@@ -6,10 +6,16 @@ These messy data sets can be tidied by melting, string splitting, and casting wi
 Follow installation guidelines, Install Anaconda and other packages
 [Install](https://github.com/ONS-OpenData/gss-data-docs/wiki/Installation-Guide)
 
-1. Create trello card for dataset
+1. Create trello card for data set
 2. Create Git hub repository for data set,  repository name should be started with department name followed by data set name, link Github url to trello card in [ONS Opendata](https://github.com/ONS-OpenData). Clone repository in your local machine 
 3. Start your tidy data code in new Jupyter book from cloned folder, save all related documents in data folder for future commit
 
-Please follow below examples of various dataset as guidelines for tidy data generation 
+Please follow below examples of various dataset as guidelines for tidy data generation, always use title of jupyter file as 
+`main.py or main.ipynb` and final tidy data file name as `observations.csv`. Find proper url link for data set, attach link to relevant trello card.( Attach Landing page and data set page url if available)
+
+
+### Xls or Xlsx files to Tidy data
+
+LTIM: Country of residence [xls data](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalmigrationcountryoflastornextresidencetable202) generated to tidy data. Jupyter code `ipynb` file and relevant jenkins and schema documents were available from [Git](https://github.com/ONS-OpenData/ONS-LTIM-country-of-residence) and published final output can view from [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fmigration%2Fons-ltim-country-of-residence). 
 
 
