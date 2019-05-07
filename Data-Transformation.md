@@ -25,5 +25,10 @@ UK Regional Trade Statistics [RTS data]( https://www.uktradeinfo.com/Statistics/
 
 Stats Wales published [Dwelling stock estimates](https://statswales.gov.wales/Catalogue/Housing/Dwelling-Stock-Estimates) data using microsoft [Open Data Protocol](https://en.wikipedia.org/wiki/Open_Data_Protocol), where data tables are in individual JSON format. Attached [GitLink](https://github.com/ONS-OpenData/WG-Dwelling-Stock-Estimates/blob/master/main.ipynb) jupyter files describes Tidy data generation of OData files and published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhousing%2Fwg-dwelling-stock-estimates).
 
+### Hierarchy in table to dimension in Tidy data
+Basic method for tidy data is to understand data hierarchy where data defined by combination of variables, here an observation  defined by various dimensions, attributes and a measure. In many manual tables multiple variables exists in single column. In [Pink Book](https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/balanceofpayments/datasets/3tradeinservicesthepinkbook2016/thepinkbook2017) transport tab  [Pinkbook2017_3.2](https://github.com/ONS-OpenData/ONS_PinkBook/blob/master/Pinkbook2017chapter3_3.2.ipynb)  describes variables in single column. Attached [GitLink](https://github.com/ONS-OpenData/ONS_PinkBook/blob/master/Pinkbook2017chapter3_3.2.ipynb) available for tidy data generation for hierarchy variations and data published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fons-pink-book-chapter-3)
+
+ 
+
 
 
