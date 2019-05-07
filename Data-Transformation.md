@@ -23,7 +23,7 @@ UK Regional Trade Statistics [RTS data]( https://www.uktradeinfo.com/Statistics/
 
 ### OData to Tidy data
 
-Stats Wales published [Dwelling stock estimates](https://statswales.gov.wales/Catalogue/Housing/Dwelling-Stock-Estimates) data using microsoft [Open Data Protocol](https://en.wikipedia.org/wiki/Open_Data_Protocol), where data more look like JSON format. Attached [GitLink](https://github.com/ONS-OpenData/WG-Dwelling-Stock-Estimates/blob/master/main.ipynb) jupyter files describes Tidy data generation of OData files and published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhousing%2Fwg-dwelling-stock-estimates).
+Stats Wales published [Dwelling stock estimates](https://statswales.gov.wales/Catalogue/Housing/Dwelling-Stock-Estimates) data using microsoft [Open Data Protocol](https://en.wikipedia.org/wiki/Open_Data_Protocol), where data tables are in individual JSON format. Attached [GitLink](https://github.com/ONS-OpenData/WG-Dwelling-Stock-Estimates/blob/master/main.ipynb) jupyter files describes Tidy data generation of OData files and published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhousing%2Fwg-dwelling-stock-estimates).
 
 
 
