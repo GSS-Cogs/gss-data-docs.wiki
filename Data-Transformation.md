@@ -21,4 +21,9 @@ LTIM: Country of residence [xls data](https://www.ons.gov.uk/peoplepopulationand
 ### ZIP files and Text files data to Tidy data
 UK Regional Trade Statistics [RTS data]( https://www.uktradeinfo.com/Statistics/RTS/Documents/Forms/AllItems.aspx) available in series of zip files. Each zip file contains fixed-width formatted text files following a [layout](https://www.uktradeinfo.com/Statistics/RTS/Documents/RTS%20Detailed%20data%20information%20pack.pdf.). Generate Tidy data based on [guidelines](https://www.uktradeinfo.com/Statistics/RTS/Documents/RTS%20Detailed%20data%20information%20pack.pdf.)  to decode positional code to dimension, Each row has two values with two measures: net mass in tonnes and statistical value in £1000's. According to measure type split files into separate files to generate tidy data so each row has one value and measure. Sample Jupyter code ipynb file available from [Git Link](https://github.com/ONS-OpenData/HMRC_RTS/blob/master/main.ipynb) and published data available from [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Ftrade%2Fhmrc_rts).
 
+### OData to Tidy data
+
+Stats Wales published [Dwelling stock estimates](https://statswales.gov.wales/Catalogue/Housing/Dwelling-Stock-Estimates) data using microsoft [Open Data Protocol](https://en.wikipedia.org/wiki/Open_Data_Protocol), where data more look like JSON format. Attached [GitLink](https://github.com/ONS-OpenData/WG-Dwelling-Stock-Estimates/blob/master/main.ipynb) jupyter files describes Tidy data generation of OData files and published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhousing%2Fwg-dwelling-stock-estimates).
+
+
 
