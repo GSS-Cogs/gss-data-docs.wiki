@@ -34,6 +34,11 @@ UK trade time series [MRET](https://www.ons.gov.uk/economy/nationalaccounts/bala
 has various dimensions in one cell, find attached Jupyter code in [GitHub](https://github.com/ONS-OpenData/ONS_MRETS/blob/master/tidy.ipynb)
 describes tidy data generation of time series data and published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Ftrade%2Fons_mrets)
 
+### Understanding Original estimate vs Revision
+
+Long-term international migration 2.05 [data](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalmigrationusualoccupationpriortomigrationtable205)
+has revisions in specific segment, please find tidy data Jupyter code in [Gitlink](https://github.com/ONS-OpenData/ONS-LTIM-Occupation/blob/master/main.ipynb) and data published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fmigration%2Fons-ltim-occupation)
+
 
 
  
