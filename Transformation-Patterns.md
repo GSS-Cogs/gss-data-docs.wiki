@@ -1,3 +1,23 @@
+## Multiple tabs
+
+We often have spreadsheets with multiple tabs, where each tab is a slice through the dataset with some dimensions held constant. When each tab has a bespoke structure, we end up wanting to split the transformation such that each tab has its own dedicated transformation script that we can step through and check that we're picking up the right structure.
+
+The convention is that the main entry point for a transformation is called `main.py`. This script is responsible for starting from the given landing page, scraping that page to find the location of the latest spreadsheet, downloading the spreadsheet and presenting it as a Databaker object encapsulating the spreadsheet tabs.
+
+The main transformation then needs to call out to transformation scripts that can deal with each tab, so we generally loop through the tabs and use the iPython `%run` command to call these scripts in turn and concatenate their results into one long Tidy table of observations.
+
+While developing these per-tab transformations, it makes sense to be able to run them in isolation without having to run the main transformation and all the other transformations while we're just concentrating on a single tab. To achieve this, we typically copy the scrape, download and databaker processing steps inside a `is_interactive()` guard, e.g.:
+
+```
+from gssutils import *
+if is_interactive():
+  scraper = Scraper('https://www.gov.uk/government/statistics/substance-misuse-treatment-for-young-people-statistics-2017-to-2018')
+  dist = scraper.distribution(title=lambda t: t.startswith('Data tables'))
+  tabs = {tab.name: tab for tab in dist.as_databaker()}
+tab = tabs['6.1.1 Trends of Age']
+```
+
+This `is_interactive()` condition will only run when we're working on the script in isolation, not when the script is called from the main transformation. Note that the final line, `tab = tabs['6.1.1 Trends of Age']` is outside the condition, so will always be run: either `main.py` sets up the `tabs` object, or if running in isolation, the `is_interactive()` part will set it up for us.
 ## Drop non-numeric values
 
 ```
