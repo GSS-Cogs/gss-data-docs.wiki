@@ -21,6 +21,8 @@ transformPipeline {
 }
 ```
 
+This references a much more complex [template Jenkins pipeline](https://git.floop.org.uk/ONS/pmd-jenkins-library/blob/master/vars/transformPipeline.groovy) that takes into account all the conventions above and defines all the stages of our automated pipelines, running the transformations, validating the results, uploading to PMD and checking the RDF Data Cube integrity constraints before finally publishing the dataset on gss-data.org.uk.
+
 Replace `FAMILY` with the dataset family, e.g. `housing`, `trade`, `migration`. This is used to look up the `table2qb` configuration.
 
 ## Jenkins Job
