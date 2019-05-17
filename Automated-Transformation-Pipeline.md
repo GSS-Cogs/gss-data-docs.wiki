@@ -4,7 +4,7 @@ We use Jenkins to automate our data transformation tasks. The general approach f
 
 1. Each transformation task, usually written in Python using Jupyter Notebooks, is kept in a Git repository of its own, named with the publishing organisation's abbreviation (e.g. ONS, HMRC) and an abbreviatedJenkins Pipeline Setup dataset title (e.g. LTIM).
 
-2. We use Jupytext to ensure only the Python source code is kept in Git, reconstituting the Jupyter notebooks (*.ipynb) files on loading them locally. The transformation is executed by turning all Python scripts (*.py) back into Jupyter notebooks (*.ipynb) and then using Jupyter to run `main.ipynb`. The main entry point script in the Git repository should therefore be called `main.py`.
+2. We use Jupytext to ensure only the Python source code is kept in Git, reconstituting the Jupyter notebooks (`*.ipynb`) files on loading them locally. The transformation is executed by turning all Python scripts (`*.py`) back into Jupyter notebooks (`*.ipynb`) and then using Jupyter to run `main.ipynb`. The main entry point script in the Git repository should therefore be called `main.py`.
 
 3. The outputs from the transformation are put in a directory, `out` and include:
 
