@@ -13,6 +13,11 @@ Follow installation guidelines, Install Anaconda and other packages
 Please follow below examples of various dataset as guidelines for tidy data generation, always use title of jupyter file as 
 `main.py or main.ipynb` and final tidy data file name as `observations.csv`. Find proper url link for data set, attach link to relevant trello card.( Attach Landing page and data set page url if available)
 
+### Tutorials on conversion from spreadsheets to data sets
+
+[Source code](https://sensiblecodeio.github.io/quickcode-ons-docs/setup/source.html)
+[Data baker](https://github.com/sensiblecodeio/databaker/blob/master/databaker/tutorial/tutorial_reference.ipynb)
+
 
 ### Xls or Xlsx files to Tidy data
 
@@ -38,6 +43,11 @@ describes tidy data generation of time series data and published in [gss-data](h
 
 Long-term international migration 2.05 [data](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalmigrationusualoccupationpriortomigrationtable205)
 has revisions in specific segment, please find tidy data Jupyter code in [Gitlink](https://github.com/ONS-OpenData/ONS-LTIM-Occupation/blob/master/main.ipynb) and data published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fmigration%2Fons-ltim-occupation)
+
+### Multiple tab data into one cube - role of artificial label
+
+Public Health England published  [Alcohol and drug misuse](https://www.gov.uk/government/collections/alcohol-and-drug-misuse-and-treatment-statistics) data, each tab generated to indicate the basis of alcohol and drug misuse statistical data to publish. Various tabs tidy data available in [Git](https://github.com/ONS-OpenData/PHE-Adult-drug-and-alcohol-treatment-statistics) concatenated and published into one cube in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhealth%2Fphe-adult-drug-and-alcohol-treatment-statistics). In this cube various artificial dimension generated to fit data into one cube.
+
 
 
 
