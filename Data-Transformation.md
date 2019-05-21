@@ -58,7 +58,13 @@ ONS [Annual Business Survey importers and exporters](https://www.ons.gov.uk/busi
 To meet cube dimension requirements the specific dimension labels were replaced with codes, these codes were from external files such as excel- xls or csv spreadsheet. Please find example of code list merge in these files [Pink Book](https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/balanceofpayments/datasets/3tradeinservicesthepinkbook2016/thepinkbook2017), 
 [MRET](https://github.com/ONS-OpenData/ONS_MRETS/blob/master/tidy.ipynb) and [HMRC_OTS_CN8](https://github.com/ONS-OpenData/HMRC_OTS_CN8/blob/f0a2946262d354a9c8e70bdec06997abb4cad79b/Prepare_sources.ipynb)
 
+### Software Readable Code
 
+ONS [International Passenger Survey 4.01](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/ipscitizenshipgroupbysexbyagebycountryoflastornextresidence) data set available with software download option where data sheets dimensions and hierarchy imported into software readable code. Generated tidy data from software codes available from [Git link](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.01) and data set published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fmigration%2Fons-ltim-passenger-survey-4-01)
+
+### Confidence Intervals
+
+Various data sets include confidence intervals for the published data, following various tidy data example available in git to understand and generate tidy data from source data [International Passenger Survey 4.04](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.04/blob/master/main.ipynb) and [International Passenger Survey 4.02](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.02/blob/master/main.ipynb)
  
 
 
