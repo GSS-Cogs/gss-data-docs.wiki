@@ -31,6 +31,7 @@ UK Regional Trade Statistics [RTS data]( https://www.uktradeinfo.com/Statistics/
 Stats Wales published [Dwelling stock estimates](https://statswales.gov.wales/Catalogue/Housing/Dwelling-Stock-Estimates) data using microsoft [Open Data Protocol](https://en.wikipedia.org/wiki/Open_Data_Protocol), where data tables are in individual JSON format. Attached [GitLink](https://github.com/ONS-OpenData/WG-Dwelling-Stock-Estimates/blob/master/main.ipynb) jupyter files describes Tidy data generation of OData files and published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhousing%2Fwg-dwelling-stock-estimates).
 
 ### Hierarchy in table to dimension in Tidy data
+
 Basic method for tidy data is to understand data hierarchy where data defined by combination of variables, here an observation  defined by various dimensions, attributes and a measure. In many manual tables multiple variables exists in single column. In [Pink Book](https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/balanceofpayments/datasets/3tradeinservicesthepinkbook2016/thepinkbook2017) transport tab  [Pinkbook2017_3.2](https://github.com/ONS-OpenData/ONS_PinkBook/blob/master/Pinkbook2017chapter3_3.2.ipynb)  describes variables in single column. Attached [GitLink](https://github.com/ONS-OpenData/ONS_PinkBook/blob/master/Pinkbook2017chapter3_3.2.ipynb) available for tidy data generation for hierarchy variations and data published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fons-pink-book-chapter-3)
 
 ### Multiple variables in one cell in source data and merge various code list to data
@@ -48,7 +49,14 @@ has revisions in specific segment, please find tidy data Jupyter code in [Gitlin
 
 Public Health England published  [Alcohol and drug misuse](https://www.gov.uk/government/collections/alcohol-and-drug-misuse-and-treatment-statistics) data, each tab generated to indicate the basis of alcohol and drug misuse statistical data to publish. Various tabs tidy data available in [Git](https://github.com/ONS-OpenData/PHE-Adult-drug-and-alcohol-treatment-statistics) concatenated and published into one cube in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhealth%2Fphe-adult-drug-and-alcohol-treatment-statistics). In this cube various artificial dimension generated to fit data into one cube.
 
+### Handling multiple measure type values spreadsheet to tidy data
 
+ONS [Annual Business Survey importers and exporters](https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/datasets/annualbusinesssurveyimportersandexporters) published data has various dimensions in one column and data in values and percentages side by side in one sheet. Attached [Git](https://github.com/ONS-OpenData/ONS_ABS) represents handling multiple measure types in tab to tidy data generation. Data published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Ftrade%2Fons_abs) 
+
+### Merging various external code list to replace label in source data
+
+To meet cube dimension requirements the specific dimension labels were replaced with codes, these codes were from external files such as excel- xls or csv spreadsheet. Please find example of code list merge in these files [Pink Book](https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/balanceofpayments/datasets/3tradeinservicesthepinkbook2016/thepinkbook2017), 
+[MRET](https://github.com/ONS-OpenData/ONS_MRETS/blob/master/tidy.ipynb) and [HMRC_OTS_CN8](https://github.com/ONS-OpenData/HMRC_OTS_CN8/blob/f0a2946262d354a9c8e70bdec06997abb4cad79b/Prepare_sources.ipynb)
 
 
  
