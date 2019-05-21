@@ -65,6 +65,16 @@ ONS [International Passenger Survey 4.01](https://www.ons.gov.uk/peoplepopulatio
 ### Confidence Intervals
 
 Various data sets include confidence intervals for the published data, following various tidy data example available in git to understand and generate tidy data from source data [International Passenger Survey 4.04](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.04/blob/master/main.ipynb) and [International Passenger Survey 4.02](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.02/blob/master/main.ipynb)
+
+### Period
+
+Period representation in Tidy data 
+* 2013 as `year/2013`, 1998 JAN as `month/1998-01` [Reference code](https://github.com/ONS-OpenData/ONS_BoP_individual-country-data/blob/master/tidy.ipynb) 
+* 1 April 2017 to 31 March 2018, Period should be `gregorian-interval/2017-04-01T00:00:00/P1Y` (i.e. one year period from 1 April 2017) [Reference code](https://github.com/ONS-OpenData/PHE-Adult-drug-and-alcohol-treatment-statistics)
+* 2001-2016 period will be `gregorian-interval/2001-01-01T00:00:00/P15Y` (i.e. a 15 year interval from 1st Jan 2001) 
+*  2006-2016 period will be  `gregorian-interval/2006-01-01T00:00:00/P10Y` (i.e. 10 years from 1st Jan 2006) [Reference Code](https://github.com/ONS-OpenData/NISRA-alcohol-deaths)
+* "2005-2009 average" use `gregorian-interval/2005-01-01T00:00:00/P4Y`
+* 2017 Q2 will be repesented as `quarter/2017-Q2` [Reference code](https://github.com/ONS-OpenData/DFT-alcohol-RAS45003)
  
 
 
