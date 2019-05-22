@@ -9,6 +9,14 @@ Open Jupyter Note book - To run the notebook, run the following command at the T
                           Command Prompt (Windows): 
 `jupyter notebook `
 
+Note: Anaconda uses its own package manager, `conda`, whereas the standard Python package manager is `pip`. To install the project requirements using `pip`, run the following command:
+
+```
+pip install -U -r https://github.com/ONS-OpenData/databaker-docker/raw/master/requirements.txt
+```
+
+If you use `conda`, follow the instructions below to add these requirements individually.
+
 ### Install Databaker 
 [Databaker](https://github.com/sensiblecodeio/databaker)
 
