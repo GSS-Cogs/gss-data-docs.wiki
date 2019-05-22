@@ -66,6 +66,10 @@ ONS [International Passenger Survey 4.01](https://www.ons.gov.uk/peoplepopulatio
 
 Various data sets include confidence intervals for the published data, following various tidy data example available in git to understand and generate tidy data from source data [International Passenger Survey 4.04](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.04/blob/master/main.ipynb) and [International Passenger Survey 4.02](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.02/blob/master/main.ipynb)
 
+If confidence intervals were distributed as `CI Upper` and `CI Lower`, those need to be separated into two different dimension. Follow Alcohol deaths UK [data set ](https://github.com/ONS-OpenData/ONS-Alcohol-specific-deaths-in-the-UK/blob/master/Tab1.ipynb), published in [gss-data](http://gss-data.org.uk/dataset?uri=http%3A%2F%2Fgss-data.org.uk%2Fdata%2Fgss_data%2Fhealth%2Fons_alcohol_deaths_uk) 
+
+
+
 ### Period
 
 Period representation in Tidy data 
