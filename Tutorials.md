@@ -4,3 +4,5 @@ To help get up to speed with all the tools and techniques we're using to go from
 2. [CSV Validation with csvlint](tutorial_csv_validation.md)
 3. [GitHub setup](tutorial_github.md)
 4. [Jenkins Pipelines](tutorial_jenkins.md)
+
+Maybe 5: stand alone installation of all the gubbins for local development.
