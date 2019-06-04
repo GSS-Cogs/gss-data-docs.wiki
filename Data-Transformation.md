@@ -18,6 +18,8 @@ Please follow below examples of various dataset as guidelines for tidy data gene
 [Source code](https://sensiblecodeio.github.io/quickcode-ons-docs/setup/source.html) and 
 [Data baker](https://github.com/sensiblecodeio/databaker/blob/master/databaker/tutorial/tutorial_reference.ipynb) are available resources for conversion of spread sheet to tidy data. 
 
+### Spread sheet vs Tidy data
+understand spread sheet before processing tidy data, first step in tidy data generation is to find observations (data or value) and what are the best possibilities to define observations using attributes under various dimensions with in the source data. 
 
 ### Xls or Xlsx files to Tidy data
 
