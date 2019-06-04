@@ -15,8 +15,8 @@ Please follow below examples of various dataset as guidelines for tidy data gene
 
 ### Tutorials on conversion from spreadsheets to data sets
 
-[Source code](https://sensiblecodeio.github.io/quickcode-ons-docs/setup/source.html)
-[Data baker](https://github.com/sensiblecodeio/databaker/blob/master/databaker/tutorial/tutorial_reference.ipynb)
+[Source code](https://sensiblecodeio.github.io/quickcode-ons-docs/setup/source.html) and 
+[Data baker](https://github.com/sensiblecodeio/databaker/blob/master/databaker/tutorial/tutorial_reference.ipynb) are available resources for conversion of spread sheet to tidy data. 
 
 
 ### Xls or Xlsx files to Tidy data
