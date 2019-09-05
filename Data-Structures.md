@@ -29,8 +29,8 @@ And have everything you need without needing to download (or even be aware of) t
 
 
 Further reading:
-https://en.wikipedia.org/wiki/OLAP_cube
-http://www.hypertextbookshop.com/dataminingbook/public_version/contents/chapters/chapter003/section004/blue/page004.html
+* https://en.wikipedia.org/wiki/OLAP_cube
+* http://www.hypertextbookshop.com/dataminingbook/public_version/contents/chapters/chapter003/section004/blue/page004.html
 
 
 ## RDF (Resource Description Framework) Datacube
@@ -48,5 +48,5 @@ These lists are then married to appropriate semantic web vocabularies.
 The (now fully semantically described) datacube can now be written to the RDF Data cube format.
 
 Further Reading:
-https://en.wikipedia.org/wiki/Resource_Description_Framework
-https://www.w3.org/standards/semanticweb/ontology
+* https://en.wikipedia.org/wiki/Resource_Description_Framework
+* https://www.w3.org/standards/semanticweb/ontology
