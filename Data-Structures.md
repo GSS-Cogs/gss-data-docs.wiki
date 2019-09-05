@@ -42,10 +42,10 @@ Less obtusely, it’s an effective way of describing concepts and the relationsh
 
 To tie this in to the section on Datacubes:
 
-Each dimension of a dataset is made up of concepts
-These concepts are defined by a concept or code list. 
-These lists are then married to appropriate semantic web vocabularies.
-The (now fully semantically described) datacube can now be written to the RDF Data cube format.
+- Each dimension of a dataset is made up of concepts
+- These concepts are defined by a concept or code list. 
+- These lists are then married to appropriate semantic web vocabularies.
+- The (now fully semantically described) datacube can now be written to the RDF Data cube format.
 
 Further Reading:
 * https://en.wikipedia.org/wiki/Resource_Description_Framework
