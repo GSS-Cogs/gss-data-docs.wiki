@@ -11,7 +11,7 @@ A DataCube is a dataset where the data has been flattened is such a way that it 
 
 For example, the following data:
 
-![tidy data](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/exampleTidyDataSlice.png)
+![tidy data](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/exampleTidyDataSlice.png | width=100)
 
 Informs the 2010 section of the following cube.
 
