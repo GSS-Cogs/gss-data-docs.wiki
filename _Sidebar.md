@@ -1,5 +1,6 @@
 * [Home](Home)
-* [Introduction](Data-Structures)
+* [Introduction](Introduction)
+  * [Data-Structures] Data Structures
 * [Dataset Review](Dataset-Review)
   * [Review Patterns](Dataset-Review-Patterns)
   * [Codelist Creation Patterns](Codelist-Creation-Patterns)
