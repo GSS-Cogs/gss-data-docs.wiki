@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Introduction](Introduction)
+* [Introductory Information](Introduction)
   * [Data Structures](Data-Structures)
 * [Dataset Review](Dataset-Review)
   * [Review Patterns](Dataset-Review-Patterns)
