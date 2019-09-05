@@ -11,11 +11,11 @@ A DataCube is a dataset where the data has been flattened is such a way that it 
 
 For example, the following data:
 
-![tidy data][https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/exampleTidyDataSlice.png]
+![tidy data](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/exampleTidyDataSlice.png)
 
 Informs the 2010 section of the following cube.
 
-![OLAP cube][https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/OLAPcube.png]
+![OLAP cube](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/OLAPcube.png)
 
 If you compare the data shown in the images you can see exactly how the non-observation columns becomes the sides of the cube. It’s this use of the non-observations columns from the tidy data file that results in them being called “dimensions”.
 
@@ -23,7 +23,7 @@ The intention behind this is to make the data easy to query, so a user intereste
 
 In other words, if you can easily slice to this:
 
-![one data row][https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/oneObservationRow.png]
+![one data row](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/oneObservationRow.png)
 
 And have everything you need without needing to download (or even be aware of) the larger dataset this observation was sourced from.
 
