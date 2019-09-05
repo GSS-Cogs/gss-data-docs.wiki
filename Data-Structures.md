@@ -23,7 +23,7 @@ The intention behind this is to make the data easy to query, so a user intereste
 
 In other words, if you can easily slice to this:
 
-![one data row](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/oneObservationRow.png)
+![one data row](https://github.com/ONS-OpenData/gss-data-docs/blob/master/resources/onsObservationRow.png)
 
 And have everything you need without needing to download (or even be aware of) the larger dataset this observation was sourced from.
 
