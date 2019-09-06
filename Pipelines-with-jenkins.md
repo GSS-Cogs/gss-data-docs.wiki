@@ -4,8 +4,8 @@ automation is as easy and robust as possible.
 
 ## Configuration Conventions
 
-1. Each transformation task, usually written in Python using Jupyter
-   Notebooks, is kept in a Git repository of its own, named with the
+1. Each transformation task, usually written in Python using [Jupyter
+   Notebooks[Jupyter-Notebooks], is kept in a Git repository of its own, named with the
    publishing organisation's abbreviation (e.g. ONS, HMRC) and an
    abbreviated dataset title (e.g. LTIM).
 
