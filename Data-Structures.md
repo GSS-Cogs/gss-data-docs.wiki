@@ -1,5 +1,5 @@
 
-This section is a very high level description of the data structures we’ll be referring to throughout.
+This section is a high level description of the data structures we’ll be referring to throughout.
 
 ## Dataset
 
@@ -7,7 +7,7 @@ A Dataset is a collection of data, for our purposes these are typically in a tab
 
 ## DataCube
 
-A DataCube is a dataset where the data has been flattened is such a way that it can be represented as “cube” of data. 
+A DataCube is a dataset where the data has been flattened is such a way that it can be represented as “cube” of data.
 
 For example, the following data:
 
@@ -43,7 +43,7 @@ Less obtusely, it’s an effective way of describing concepts and the relationsh
 To tie this in to the section on Datacubes:
 
 - Each dimension of a dataset is made up of concepts
-- These concepts are defined by a concept or code list. 
+- These concepts are defined by a concept or code list.
 - These lists are then married to appropriate semantic web vocabularies.
 - The (now fully semantically described) datacube can now be written to the RDF Data cube format.
 
