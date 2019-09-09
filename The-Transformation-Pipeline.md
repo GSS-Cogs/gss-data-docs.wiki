@@ -5,7 +5,7 @@ Pipelines by their nature are largely boiler-plate and reused with minimal chang
 
 Code comments are included and are always `//lines that start with two forward slashes`.
 
-```json
+```
 pipeline {
     agent {
         label 'master'
