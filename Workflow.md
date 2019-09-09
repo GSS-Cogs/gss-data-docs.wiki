@@ -1,6 +1,5 @@
 
-This section details the projects workflow. The following are very high level
-outines of the process for creating [Pipelines](Pipelines) that meet our
+This section details the projects workflow. The following are very high level outines of the process for creating [Pipelines](Pipelines) that meet our
 [Project Goals](Project-Goals).
 
 [Dataset Review](Dataset-Review) -The initial planning phase, a pre-extraction exercise where the team discuss the challenges presented by a given dataset, agreeing an

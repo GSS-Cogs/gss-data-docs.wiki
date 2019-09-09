@@ -91,7 +91,7 @@ dimension lookup...
 ### Tidy data
 * Source data Format – xls, xlsx, flat, Odf, Text, odata
 * The columns headers are composed of the possible values
-* Variables are stored in both rows and columns 
+* Variables are stored in both rows and columns
 * Multiple variables stored in one column
 * Columns contain multiple values eg: sex and age
 * Mixture of zeros and missing values NaN
@@ -104,16 +104,15 @@ dimension lookup...
 
 ### Challenges
 
-### Source files 
+### Source files
 * specific sheet issues in tabs
 * Date format – Various
-* CI intervals – missing 
+* CI intervals – missing
 * Duplicates
 * Typo errors
-### reference data/meta data 
+### reference data/meta data
 * Code list
 * Missing data
 ### issues to make sense of data
 * String modifications
 * Labels -notation
-

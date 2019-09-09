@@ -1,0 +1,8 @@
+Whilst working on [reviewing a dataset](https://github.com/ONS-OpenData/gss-data-docs/wiki/Dataset-Review), there are some common considerations that are helpful to keep in mind. A few examples of these are listed below:
+
+* When reviewing datasets in Excel spreadsheets that contain multiple tabs, we will often want to combine the data from the tabs into a singe cube (and a single tidy CSV), so try to identify what the common dimensions, measures and attributes are, that are reused across the tabs. It's helpful to start with high level/top concepts for each tab/table and then look at the further breakdowns to see how much overlap there is.
+
+* When creating codelists to be used in `table2qb` transformations (as outlined [here](https://github.com/Swirrl/table2qb/blob/master/doc/usage.md#creating-codelists)), it's best to then use sluggified Notation values in the tidy output CSV file. Once the codelist for a given dimension has been prepared, it can be suggested in the dataset Trello card to use Notation values from that codelist during the data transform stem and in the tidy output CSV.
+
+* Some dimensions might be reused across multiple dataset families, and those are currently captured in the [ref_common repo](https://github.com/ONS-OpenData/ref_common).
+For example, if a certain dimension is currently listed in `ref_migration` `columns.csv` but it is then discovered that this dimension is also used in a trade dataset, it's good practice to add that dimension to `ref_common` configuration files (`columns.csv` and `components.csv`), and remove it's existing definition from `ref_migration`, so only one instance of its definition is left in `ref_common`.

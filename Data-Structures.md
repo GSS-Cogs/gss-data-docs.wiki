@@ -5,6 +5,9 @@ This section is a high level description of the data structures we’ll be refer
 
 A Dataset is a collection of data, for our purposes these are typically in a tabular structure and come in a variety of formats, with MS Excel and CSV being by far the most common. If you’ve used spreadsheet software before then the chances are you’ve used some variation of a dataset.
 
+Further reading:
+[RDF data cube](https://www.w3.org/TR/vocab-data-cube/)
+
 ## DataCube
 
 A DataCube is a dataset where the data has been flattened is such a way that it can be represented as “cube” of data.
@@ -27,6 +30,7 @@ In other words, if you can easily slice to this:
 
 And have everything you need without needing to download (or even be aware of) the larger dataset this observation was sourced from.
 
+This structuring is commonly referred to as "Tidy" data, which is structured and machine-readable data where each observation is row, each variable a column and each type of observational unit forms a table.
 
 Further reading:
 * https://en.wikipedia.org/wiki/OLAP_cube
@@ -47,6 +51,9 @@ To tie this in to the section on Datacubes:
 - These lists are then married to appropriate semantic web vocabularies.
 - The (now fully semantically described) datacube can now be written to the RDF Data cube format.
 
+For a more technical description of RDF data cubes please see [dimensions, attributes and measures](https://www.w3.org/TR/vocab-data-cube/#dsd-dimensions),
+
 Further Reading:
+* https://www.w3.org/TR/vocab-data-cube/
 * https://en.wikipedia.org/wiki/Resource_Description_Framework
 * https://www.w3.org/standards/semanticweb/ontology
