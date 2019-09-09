@@ -8,7 +8,7 @@
   * [Dataset Review](Dataset-Review)
     * [High Level Steps](high-level-steps)
     * [Example Review](Example-Review)
-    * [Table2qb & RDF](Table2qb-&-RDF-Considerations)
+    * [Table2qb & RDF](Table2qb-&-RDF)
     * [Common Considerations](Common-Considerations)
     * [Storing Review Comments](Storing-Review-Comments)
   * [Data Transformation](Data-Transformation)
