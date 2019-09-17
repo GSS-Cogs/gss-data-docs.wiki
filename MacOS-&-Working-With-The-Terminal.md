@@ -1,6 +1,4 @@
 
-## MacOS & Working With The Terminal
-
 The following is a quick summary of some useful day-1 info for using OSX (the mac operating system, version 10) as well as some common command line functions.
 
 This is provided as an initial reference source only and is in no way intended to be exhaustive.
