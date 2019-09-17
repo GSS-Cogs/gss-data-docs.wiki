@@ -19,6 +19,7 @@
     * [The Reference Pipeline](The-Reference-Pipeline)
     * [The Transformation Pipeline](The-Transformation-Pipeline)
 * [Resources](Resources)
+  * [MacOS & Working With The Terminal](MacOS-&-Working-With-The-Terminal)
   * [Code](Code)
     * [Transformation Patterns](Transformation-Patterns)
     * [FAQ](FAQ)  
