@@ -10,6 +10,7 @@ This guide will show the most minimalist steps required to get up and running.
 * install brew via `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 * install python3 with brew `brew install python3`
 * install COGS python packages `pip3 install -U -r https://github.com/ONS-OpenData/databaker-docker/raw/master/requirements.txt`
+* `pip3 install jupyterlab`
 
 Just remember to differentiate this install from the default python2 (i.e by using `pip3` and `python3`).
 
@@ -69,3 +70,7 @@ Run below extensions on Anaconda prompt to view Jupytext in Jupyter Notebook, Th
 `jupyter nbextension enable --py jupytext`
 
 ***
+
+
+docker run -it -p 8888:8888 --user $(id -u):$(id -g) --group-add users -w /workspace -v $PWD:/workspace cloudfluff/databaker jupyter notebook --ip=0.0.0.0
+docker run -it --rm --user $(id -u):$(id -g) --group-add users -v "$(pwd)":/home/jovyan -p 8888:8888 jupyter/scipy-notebook
