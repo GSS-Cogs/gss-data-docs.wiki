@@ -12,23 +12,22 @@ Beyond that, the guiding principle to consider when creating notebooks is as fol
 *Pipelines work on data that's often created by people, people are inconsistent data producers so all
 pipelines will eventually break - so the goal of all extraction code is to be easily understood, maintained and updated.*
 
-To help realise that the following is a list of conventions and rules for writing transformation code:
+To help realise that the following is a list of conventions and rules for writing transformation code (examples will follow that highlight the structure of a transformation piece with these conventions applied):
 
 * Run your scraper in a notebook cell of its own to get immediate output of the result.
 
 * When you get the chosen distribution(s) from the scraper, do so in its own notebook cell. Create some visible output of what you've selected.
 
-* Create a cell that represents the bulk of the processing, a `process cell`. This cell should either process a "tab" of data, or (preferably) loop through and process multiple tabs.
+* Create a cell that represents the bulk of the processing, a principle processing cell. This cell should either process a single "tab" of data, or (preferably) loop through and process multiple tabs.
 
 * If you need to filter the selection of tabs do so with a [python list comprehension](https://www.programiz.com/python-programming/list-comprehension) placed just before the "for tab in tabs:" loop.
 
-* Each selection (observations, time, geography etc) should be handled where possible in its own `selection block` of code.
+* Each selection (observations, time, geography etc) should be handled where possible in its own block of code. Where a single selection requires more than four lines, use comment demarcation (i.e "`#--- Select obervations ---`") to make it clear where multiple smaller code blocks are informing a single selection of cells.
 
-* Each `selection block` of code should start with a comment plainly stating the *intent* of the code (this is very useful for
-  debugging broken pipelines).
+* Each block of selection code should start with a comment plainly stating the *intent* of the code (this is very useful for debugging broken pipelines). Stating what seems obvious is fine, it may not be as obvious a year later!
 
-* Where possible every `selection block` should end with an assertion or sanity check, to help confirm the
-desired values have been selected.
+* Where possible every selection block should end with an assertion or sanity check, to help confirm the
+desired values have been selected. One (maybe 2) lines is enough, more than that and it's better to skip the assertion to avoid the complexity.
 
 * The selection for dimensions should happen before and separately from dimension creation.
 
@@ -40,7 +39,9 @@ desired values have been selected.
 
 * Wherever possbile, name variables and functions using `snake_case` rather than `CamelCase`, i.e use `my_variable = 1` not `MyVariable = 1`.
 
-* Any post processing operation that cannot fit onto a single line should be done via a function using the pandas `.apply()` mechanism. This function should be plainly commented to explain what it's for (again, the *intent* is the important part here).
+* Any post processing operation that cannot fit onto a single overlapping line (so about a line and a half) should be done via a function using the pandas `.apply()` mechanism. This function should be plainly commented to explain what it's for (again, the *intent* is the important part here).
+
+* Any complex pandas operation or lambda function should be commented. Again, the comment should detail *intent*.
 
 * The concatenation and writing of the output should happen in an individual cell that is the last-but-one cell in the notebook.
 
