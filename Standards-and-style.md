@@ -1,7 +1,7 @@
 
 ### Standards and Style
 
-In general Python written for the COGS project is aiming to be compliant with the [pep8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
+Python written for the COGS project is aiming to be compliant with the [pep8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
 
 This is accomplished via a jupyter lab plugin for code formatting (you won't need to remember the
 entire standard). Install instructions for this plugin are included as part of the [software installation guide](Software-Installation-Guide).
