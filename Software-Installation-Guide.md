@@ -16,8 +16,21 @@ Please note - this will be quite slow.
 
 Just remember to differentiate this install from the default python2 when you use it (i.e by using `pip3` and `python3`).
 
-### GitHub
+### Pep8 Automatic Code Formatting
 
+Python written for the COGS project is aiming to be compliant with the [pep8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
+
+This is accomplished via a jupyter lab plugin for code formatting (you won't need to remember the entire standard).
+
+From a terminal run:
+* `pip install --upgrade autopep8`
+* `jupyter labextension install @ryantam626/jupyterlab_code_formatter`
+* `pip install jupyterlab_code_formatter`
+* `jupyter serverextension enable --py jupyterlab_code_formatter`
+
+To use the formatter as part of your workflow via the menu option - please see the demonstration [here](https://github.com/ryantam626/jupyterlab_code_formatter).
+
+### GitHub
 
 #### 1.) Creating a github account
 
@@ -59,7 +72,7 @@ Once your ready to join let someone know via a slack message that includes your 
 
 ### Sourcetree
 
-*Note - hold off on this one for now please. An operating system update may be required or our machines.*
+*Note - hold off on this one for now please. An operating system update may be required for our machines.*
 
 Sourcetree is a UI that overlays git to allow for easier management and interaction with git repositories.
 
