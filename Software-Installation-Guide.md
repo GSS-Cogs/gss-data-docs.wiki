@@ -16,21 +16,6 @@ Please note - this will be quite slow.
 
 Just remember to differentiate this install from the default python2 when you use it (i.e by using `pip3` and `python3`).
 
-
-hey Shannon
-
-Barring anything from Martyn I'd look through the following.
-
-One pre-warning though - those tutorials were pretty much the extent of the prepared intro so this is more of an info dump, just nose around and see what's useful and what makes sense to you.
-
-This is some older documentation on databaker usage, ignore the earlier sections but there's some nice info on selection methods:
-https://ons-opendata.github.io/databaker_docs/selection.html
-
-This is a notebook I've been refactoring (we may or may not change some of the conventions yet, conversations to come), if you download the source from that url then follow the code (hopefully) it'll make some sort of sense.
-https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.04/blob/refactor/main.ipynb
-
-I'll see if I can dig out a few more nice examples in a bit.
-
 ### GitHub
 
 
