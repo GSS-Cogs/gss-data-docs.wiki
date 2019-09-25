@@ -102,15 +102,3 @@ Run below extensions on Anaconda prompt to view Jupytext in Jupyter Notebook, Th
 `jupyter nbextension install --py jupytext`
 
 `jupyter nbextension enable --py jupytext`
-
-***
-
-Broader point, is github issues/projects definitely the approach we're taking? Not saying it shouldn't be, but if there's ongoing delivery-type conversations (no idea ) I'd be worried about migrating then having to un-migrate it back again.
-
-If those conversation are still happening, I'd just migrate one
-good example as a "this is what we want/need because.." thing.
-
-
-
-docker run -it -p 8888:8888 --user $(id -u):$(id -g) --group-add users -w /workspace -v $PWD:/workspace cloudfluff/databaker jupyter notebook --ip=0.0.0.0
-docker run -it --rm --user $(id -u):$(id -g) --group-add users -v "$(pwd)":/home/jovyan -p 8888:8888 jupyter/scipy-notebook
