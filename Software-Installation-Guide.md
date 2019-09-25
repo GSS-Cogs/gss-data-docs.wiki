@@ -47,15 +47,14 @@ To set this up you'll need to create two files on your machine, a `private key` 
 
 To set this up you'll need to make use of your MAC command line (if in doubt click launchpad on the task bar and search for "terminal").
 
-Then just follow [the instructions here](https://flaviocopes.com/how-to-setup-git-ssh-keys/) but please note - the guide will walk you through *generating* both keys, but only *uploading* the public one - this is 100% fine. Once the private key is generated as per the guide you don't need to do anything with it. 
+Then just follow [the instructions here](https://flaviocopes.com/how-to-setup-git-ssh-keys/) but please note - the guide will walk you through *generating* both keys, but only *uploading* the public one - this is 100% fine. Once the private key is generated as per the guide you don't need to do anything with it.
 
 
 #### 3.) Join the GSS-Cogs Github Organisation
 
 The COGS github account can be viewed here: "https://github.com/GSS-Cogs"
 
-Once your ready to join let someone know via a slack message that includes your githubID (you'll create this during signup) for an invite.
-
+Once your ready to join let someone know via a slack message that includes your github username (you'll create this during signup) for an invite.
 
 
 ### Sourcetree
