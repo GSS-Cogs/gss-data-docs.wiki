@@ -60,6 +60,8 @@ Once your ready to join let someone know via a slack message that includes your 
 
 ### Sourcetree
 
+*Note - hold off on this one for now please. An operating system update may be required or our machines.*
+
 Sourcetree is a UI that overlays git to allow for easier management and interaction with git repositories.
 
 If you're unfamiliar with github and the command line this is highly recommended and will likely save you a great many headaches.
