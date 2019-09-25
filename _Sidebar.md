@@ -27,8 +27,7 @@
     1. [Jupyter Databaker and friends](https://github.com/ONS-OpenData/gss-data-docs/wiki/Tutorial-1:-Jupyter,-Databaker-and-friends)
     2. [CSV Validation with csvlint](https://github.com/ONS-OpenData/gss-data-docs/wiki/Tutorial-2:-CSV-Validation-with-csvlint)
     3. [GitHub](https://github.com/ONS-OpenData/gss-data-docs/wiki/Tutorial-3:-GitHub)
-    4. [Jenkins](https://github.com/ONS-OpenData/gss-data-docs/wiki/Tutorial-4:-Jenkins)
-  * [Examples](Examples)  
+    4. [Jenkins](https://github.com/ONS-OpenData/gss-data-docs/wiki/Tutorial-4:-Jenkins) 
 * [Software Installation Guide](Software-Installation-Guide)
 * Components:
   * [Automated Transformation Pipelines](Automated-Transformation-Pipeline)
