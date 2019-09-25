@@ -84,6 +84,8 @@ Click [Sourcetree Help](https://confluence.atlassian.com/get-started-with-source
 
 ### Install Jupytext
 
+*Note - please ignore for now. Haven't tried it on a mac yet.*
+
 [Jupytext install Git](https://github.com/mwouts/jupytext#installation)
 
 Follow below guidelines for windows installation, on Anaconda prompt run
