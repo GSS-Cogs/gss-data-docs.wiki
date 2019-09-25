@@ -6,4 +6,4 @@ a) Install Ruby and the forked version of csvlint;
 
 b) install Docker and use cloudfluff/csvlint; or
 
-c) create a web app.
+c) ~~create a web app~~. See [csvlint.floop.org.uk](https://csvlint.floop.org.uk).
