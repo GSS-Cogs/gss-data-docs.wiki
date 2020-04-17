@@ -18,7 +18,7 @@
   * [Creating the pipeline](Creating-the-pipeline)
     * [The Reference Pipeline](The-Reference-Pipeline)
     * [The Transformation Pipeline](The-Transformation-Pipeline)
-* [Quality assurance process]
+* [Quality assurance process](https://github.com/GSS-Cogs/gss-data-docs/wiki/Quality-assurance-process)
 * [Resources](Resources)
   * [MacOS & Working With The Terminal](MacOS-&-Working-With-The-Terminal)
   * [Code](Code)
