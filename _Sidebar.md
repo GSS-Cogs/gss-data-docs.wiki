@@ -18,6 +18,7 @@
   * [Creating the pipeline](Creating-the-pipeline)
     * [The Reference Pipeline](The-Reference-Pipeline)
     * [The Transformation Pipeline](The-Transformation-Pipeline)
+* [Quality assurance process]
 * [Resources](Resources)
   * [MacOS & Working With The Terminal](MacOS-&-Working-With-The-Terminal)
   * [Code](Code)
