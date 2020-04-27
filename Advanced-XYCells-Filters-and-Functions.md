@@ -153,4 +153,4 @@ dimensions = [
 
 which gets you:
 
-![dynamic overrides](https://github.com/GSS-Cogs/gss-data-docs/blob/master/resources/dynamic-overrides.jpeg)
+![dynamic overrides](https://github.com/GSS-Cogs/gss-data-docs/blob/master/resources/dynamic-overrides.png)
