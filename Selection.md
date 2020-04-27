@@ -87,11 +87,11 @@ moves your entire selection one space in a cardinal direction.
 example:
 
 
-![set operators](_static/selectBeforeShift.png)
+![select before shift](https://github.com/GSS-Cogs/gss-data-docs/blob/master/resources/selectBeforeShift.png)
 
 selection.shift(RIGHT).shift(RIGHT)
 
-![set operators](_static/selectAfterShift.png)
+![select after shift](https://github.com/GSS-Cogs/gss-data-docs/blob/master/resources/selectAfterShift.png)
 
 
 Shifting by integer n places:
@@ -174,4 +174,4 @@ newbag = bigbag - bag_of_cells_we_dont  # also .difference
 newbag = bag & other_bag                # also .intersection
 ```
 
-![set operators](_static/setoperators_scraperwiki.jpg)
+![set operators](https://github.com/GSS-Cogs/gss-data-docs/blob/master/resources/setoperators_scraperwiki.jpeg)
