@@ -1,7 +1,5 @@
 
-# Selection
-
-Before starting this, it's advisable to work through our initial databaker lab here: https://github.com/GSS-Cogs/databaker-walkthrough to gain an understanding of how we use the databaker library.
+Before starting this section, it's advisable to work through our initial databaker lab here: https://github.com/GSS-Cogs/databaker-walkthrough to gain an understanding of how we use the databaker library.
 
 For a non COGS user (i.e someone intending to use databaker without our scrapers) see here: https://github.com/ONS-OpenData/Databaker_Walkthrough_1
 
