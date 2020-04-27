@@ -1,7 +1,4 @@
 
-
-# Advanced: XYCells, Filters and Functions
-
 This page delves into some of the "under the hood" mechanisms you can use to power more complicated extraction methods.
 
 # XYCells
