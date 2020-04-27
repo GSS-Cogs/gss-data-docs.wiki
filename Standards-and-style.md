@@ -31,11 +31,9 @@ desired values have been selected. One (maybe 2) lines is enough, more than that
 
 * The selection for dimensions should happen before and separately from dimension creation.
 
-* Every conversion segment (which usually equates to one extracted tab of data) should result in at least one html preview via savepreviewhtml. This preview code must **always be included** (they are integral to debugging broken pipelines).
-
 * The correct convention for a flattened sheet of data is `tidy_sheet`.
 
-* The correct convention for a list of `tidy_sheet`'s is `tidied_sheets`.
+* The correct convention for a list of `tidy_sheet`'s is `tidy_sheets`.
 
 * Wherever possbile, name variables and functions using `snake_case` rather than `CamelCase`, i.e use `my_variable = 1` not `MyVariable = 1`.
 
@@ -43,11 +41,4 @@ desired values have been selected. One (maybe 2) lines is enough, more than that
 
 * Any complex pandas operation or lambda function should be commented. Again, the comment should detail *intent*.
 
-* The concatenation and writing of the output should happen in an individual cell that is the last-but-one cell in the notebook.
-
-* The last cell in the notebook should write the metadata.
-
-
-### Further Reading And Resources
-
-[Example 1](https://github.com/ONS-OpenData/ONS-LTIM-Passenger-Survey-4.04/tree/refactor).
+* The output of the data and metadata should happen at the very end of the notebook.
