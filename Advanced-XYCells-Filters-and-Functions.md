@@ -16,9 +16,16 @@ class XYCell(object):
     self.value       # the literal value, what you see in the tabulated source
     self.x           # the absolute horizontal offset (zero indexed). so it x is 0 we're in column A
     self.y           # the absolute vertical offset (zero indexed). so it y is 0 we're in row 1
-    properties: {
-      Bold: True/False      # Is this cell styled as bold
-      IsBlank: True/False   # Is there anything in self.value
+    self.properties:
+       """
+       A varying list of BOOLEAN cell properties that are extracted during the databaker load process (success and available properties will
+       vary depending on source)
+
+       'bold', 'size', 'italic', 'font_name', 'strikeout', 'underline', 'font_colour',
+       'background_colour', 'any_border', 'all_border', 'richtext', 'blank', 'a_date', 'formatting_string'
+
+       Can be accessed via eg: self.properties.blank
+       """
     }
 
 # NOTE - there are a number of properties beyond those in the example, they're intended as supplementary information to allow more advanced or performant conditional selection.
@@ -35,13 +42,13 @@ Think of this example:
 
 Databaker is:
 - `tab.excel_ref("A")` - from the 'tab' (a direct pointer to the pristine source) filter out all xyCells that don't have a .x value of 0 and put the result in the current selection list.
-- `.expand(RIGHT)` looks for cells from the pristine selection with the same .y (vertical) property as a selected cell but with a greater x value (i.e "to the right" but on the same plane) and adds them to the current selection.
+- `.expand(RIGHT)` looks for cells from the pristine selection with the same .y (vertical) property as a selected cell but with a greater x value (i.e "to the right" but on the same plane) and add them to the current selection.
 - `.is_not_blank()` filters out all xyCells from the current selection that have a IsBlank:True property.
 
 So the vast majority of databaker selection methods boil down to two principles:
 
 - Filter the "current selection" down based on their xyCell attributes and properties.
-- Expand the "current selection" by brining in cells from the "pristine" bag, based on xyCell attributes and properties
+- Expand the "current selection" by bringing in cells from the "pristine" bag, based on xyCell attributes and properties
 
 
 To demonstrate the power if this - here's a specious and overcomplicated example of direct XYCell filtering:
@@ -123,23 +130,27 @@ An example function to extract this data
 
 def get_time_dimension(tab):
 
-  # Create time dimension
-  time_cells = tab.excel_ref("B1").expand(RIGHT)
-  dim = HDIM(time_cells, "Time", DIRECTLY, ABOVE)
+    # Create time dimension
+    time_cells = tab.excel_ref("B1").expand(RIGHT)
+    dim = HDim(time_cells, "Time", DIRECTLY, ABOVE)
 
-  # Where blank: check left and right of each dimension header
-  # to find the valid time value
-  for cell in dim.hbagset:
-    for offset in [-1, 1]:
-      offset_cell = [x for x in time_cells if x.x+offset == cell.x][0]
-      if not offset_cell.properties["is_blank"]:
-        dim.AddCellValueOverride(cell, offset_cell)
-        break
-
+    # Where blank: check left and right of each dimension header
+    # to find the valid time value
+    for cell in dim.hbagset:
+        for offset in [-1, 1]:
+            offset_cell = [x for x in time_cells if x.x+offset == cell.x]
+            if len(offset_cell) == 1:
+                if not offset_cell[0].properties["blank"]:
+                    dim.AddCellValueOverride(cell, offset_cell[0].value)
+                    break
     return dim
 
 dimensions = [
-  get_time_dimension(tab)
+    get_time_dimension(tab)
   ]
 
 ```
+
+which gets you:
+
+![dynamic overrides](https://github.com/GSS-Cogs/gss-data-docs/blob/master/resources/dynamic-overrides.jpeg)
